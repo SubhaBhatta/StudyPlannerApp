@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Tag styles */
+.tag {
+  display: inline-block;
+  background: #bfdbfe;
+  color: #1e40af;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  margin-right: 0.25rem;
+}
+
+/* Feedback messages */
+.success {
+  color: #16a34a;
+  font-weight: 500;
+}
+.error {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* Notes box */
+.notes-box {
+  background: #f0f9ff;
+  border-radius: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+}
